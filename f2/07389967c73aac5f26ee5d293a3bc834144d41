@@ -1,0 +1,21 @@
+community-docs/v2.15/modules/ROOT/pages/getting-started/installation-and-upgrade/install-upgrade-on-a-kubernetes-cluster/rancher-on-ovhcloud-mks.adoc
+  s_e231214d4380a9::t_06a891321c4e23 91
+community-docs/v2.16/modules/ROOT/pages/getting-started/installation-and-upgrade/install-upgrade-on-a-kubernetes-cluster/rancher-on-ovhcloud-mks.adoc
+  s_e231214d4380a9::t_9fa61c76b75bfe 91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f207389967c73aac5f26ee5d293a3bc834144d41",
+  "prompts": {},
+  "sessions": {
+    "s_e231214d4380a9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8de837b7-e611-48dc-9e1a-6484116458d1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "pgonin <paul.gonin@suse.com>"
+    }
+  }
+}
